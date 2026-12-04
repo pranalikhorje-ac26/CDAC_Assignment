@@ -1,0 +1,22 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+  <groupId>com.cdac</groupId>
+  <artifactId>test-maven</artifactId>
+  <version>0.0.1</version>
+  <name>test-maven</name>
+  <description>Simple Maven Based Project for Hibernet dependencies</description>
+  <!-----Build plugin to specify jdk version-->
+  <build>
+  <plugin>
+  <!--maven compiler plug in-->
+  <gropuId>org.apache.maven.plugins</gropuId>
+  <articatId>maven-compiler-plugin</articatId>
+  <version>3.16.0</version>
+  <configuration>
+  <source>21</source>
+  <target>21</target>
+  </configuration>
+  </plugin>
+  
+  </build>
+</project>
