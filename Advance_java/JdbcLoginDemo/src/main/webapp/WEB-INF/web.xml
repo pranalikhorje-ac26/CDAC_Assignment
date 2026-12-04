@@ -1,0 +1,32 @@
+<!DOCTYPE web-app PUBLIC
+ "-//Sun Microsystems, Inc.//DTD Web Application 2.3//EN"
+ "http://java.sun.com/dtd/web-app_2_3.dtd" >
+
+<web-app>
+  <display-name>Archetype Created Web Application</display-name>
+  <servlet>
+  	<servlet-name>LoginControllerServlet</servlet-name>
+  	<display-name>LoginControllerServlet</display-name>
+  	<description></description>
+  	<servlet-class>com.jdbclogindemo.servlet.LoginControllerServlet</servlet-class>
+  </servlet>
+  <servlet>
+  	<servlet-name>ErrorServlet</servlet-name>
+  	<display-name>ErrorServlet</display-name>
+  	<description></description>
+  	<servlet-class>com.jdbclogindemo.servlet.ErrorServlet</servlet-class>
+  </servlet>
+  <servlet-mapping>
+  	<servlet-name>LoginControllerServlet</servlet-name>
+  	<url-pattern>/checkuser</url-pattern>
+  </servlet-mapping>
+  <servlet-mapping>
+  	<servlet-name>ErrorServlet</servlet-name>
+  	<url-pattern>/error</url-pattern>
+  </servlet-mapping>
+  
+  <welcome-file-list>
+  <welcome-file>login.html</welcome-file>
+  
+  </welcome-file-list>
+</web-app>
